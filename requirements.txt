@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+nltk
+wordcloud
+gensim
+shap
+transformers
+datasets
+accelerate
+torch
+joblib
