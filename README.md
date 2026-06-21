@@ -37,32 +37,32 @@ To run this project, you will need to set up a Python environment and install th
 ### Sentiment Distribution
 An initial check confirmed the dataset has a balanced distribution of positive and negative reviews, ensuring no model bias towards one class.
 
-![Sentiment Distribution](/content/drive/MyDrive/NLP Sentiment Analysis/plots/sentiment_distribution.png)
+![Sentiment Distribution](plots/sentiment_distribution.png)
 
 ### Review Length Distribution
 Most reviews fall within a typical length range, with some longer, more detailed reviews. This insight helps in understanding text characteristics and potential feature engineering.
 
-![Review Length Distribution](/content/drive/MyDrive/NLP Sentiment Analysis/plots/review_length_distribution.png)
+![Review Length Distribution](plots/review_length_distribution.png)
 
 ### t-SNE Visualization of Reviews
 This 2D visualization of TF-IDF features, reduced using t-SNE, helps assess how well positive and negative sentiments are separated in the feature space.
 
-![t-SNE Visualization of Reviews](/content/drive/MyDrive/NLP Sentiment Analysis/plots/tsne_visualization.png)
+![t-SNE Visualization of Reviews](plots/tsne_visualization.png)
 
 ### Model Comparison
 Comparison of accuracy for Logistic Regression, Naive Bayes, and Random Forest models, highlighting Logistic Regression as the top performer among traditional ML approaches.
 
-![Model Comparison](/content/drive/MyDrive/NLP Sentiment Analysis/plots/model_comparison.png)
+![Model Comparison](plots/model_comparison.png)
 
 ### Confusion Matrix for Logistic Regression
 Detailed breakdown of correct and incorrect classifications for the Logistic Regression model, showing its robust performance with relatively low false positives and negatives.
 
-![Logistic Regression Confusion Matrix](/content/drive/MyDrive/NLP Sentiment Analysis/plots/confusion_matrix.png)
+![Logistic Regression Confusion Matrix](plots/confusion_matrix.png)
 
 ### SHAP Summary Plot
 Visualizes the impact of individual words (features) on the Logistic Regression model's sentiment predictions, showing which terms drive positive or negative classifications.
 
-![SHAP Summary Plot](/content/drive/MyDrive/NLP Sentiment Analysis/plots/shap_summary.png)
+![SHAP Summary Plot](plots/shap_summary.png)
 
 ## Key Insights
 
